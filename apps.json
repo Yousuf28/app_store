@@ -1,6 +1,16 @@
 {
   "apps": [
     {
+      "slug": "dishari",
+      "name": "Dishari",
+      "bundle_id": "com.dishari.app",
+      "url": "https://yousuf28.github.io/app_store/dishari/",
+      "privacy_url": "https://yousuf28.github.io/app_store/dishari/privacy.html",
+      "support_url": "https://yousuf28.github.io/app_store/dishari/support.html",
+      "tagline": "Prayer times, adhan and Qibla",
+      "description": "Dishari is a simple prayer companion for Muslims in the United States. It calculates the five daily prayer times for your location, shows the current and next prayer at a glance, and points you toward the Qibla."
+    },
+    {
       "slug": "lollipop-dress-up",
       "name": "Lollipop Dress Up",
       "bundle_id": "yousuf.kLollipop",
