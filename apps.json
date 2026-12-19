@@ -18,6 +18,15 @@
       "support_url": "https://yousuf28.github.io/app_store/spell-my-list/support.html",
       "tagline": "Practice your own spelling words",
       "description": "Spell My List lets students type or scan their weekly spelling words, hear each word aloud, and check their answers right away. Hint sentences are generated on the device. No accounts, ads, or tracking."
+    },
+    {
+      "slug": "elementary-math-scratchpad",
+      "name": "Elementary Math ScratchPad",
+      "url": "https://yousuf28.github.io/app_store/elementary-math-scratchpad/",
+      "privacy_url": "https://yousuf28.github.io/app_store/elementary-math-scratchpad/privacy.html",
+      "support_url": "https://yousuf28.github.io/app_store/elementary-math-scratchpad/support.html",
+      "tagline": "Addition, subtraction and multiplication with a scratchpad",
+      "description": "Elementary Math ScratchPad gives students addition, subtraction and multiplication practice with a built-in scratchpad for working out the answer. Points are saved on the device. No ads, no tracking, works offline."
     }
   ]
 }
